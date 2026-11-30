@@ -61,10 +61,18 @@
         <p>Exploreu els objectes per temàtiques i descobriu per a què servien, qui els feia servir i què ens expliquen.
         </p>
       </div>
+
+      <div class="collection-search">
+        <span class="search-icon">⌕</span>
+        <input type="search" id="object-search" placeholder="Cerca un objecte, una paraula..."
+          aria-label="Cerca objectes de la col·lecció">
+      </div>
+      <p id="search-results" class="search-results" aria-live="polite"></p>
+
       <div class="filters">
         <button class="filter-button active" data-filter="tots" data-label="Tots" aria-pressed="true">Tots
-          </button><button class="filter-button" data-filter="casa" data-label="A casa" aria-pressed="false">A casa
-          </button><button class="filter-button" data-filter="camp" data-label="Les feines del camp"
+        </button><button class="filter-button" data-filter="casa" data-label="A casa" aria-pressed="false">A casa
+        </button><button class="filter-button" data-filter="camp" data-label="Les feines del camp"
           aria-pressed="false">Les feines del camp</button><button class="filter-button" data-filter="poble"
           data-label="La vida al poble" aria-pressed="false">La vida al poble </button><button class="filter-button"
           data-filter="musica" data-label="Música i festes" aria-pressed="false">Música i festes</button>
@@ -143,7 +151,8 @@
           <div class="object-info">
             <p class="object-category">A CASA</p>
             <h3>Bufador</h3>
-            <p>Es feia servir per avivar el foc quan estava a punt d'apagar-se. Aquest tenia un forat a l'interior, i va venir de Tronchón.</p>
+            <p>Es feia servir per avivar el foc quan estava a punt d'apagar-se. Aquest tenia un forat a l'interior, i va
+              venir de Tronchón.</p>
             <!-- <p class="memory">Afegiu-hi un record d’Antonio, una anècdota o informació sobre la seva història.</p>
             ÀUDIO (fase II): <audio controls preload="none" src="audio/casa-05.mp3"></audio> -->
           </div>
@@ -205,7 +214,8 @@
           <div class="object-info">
             <p class="object-category">A CASA</p>
             <h3>Cepillero</h3>
-            <p>S'utilitzava per a guardar les pintes i els respalls i a la piqueta s'hi posava aigua beneïda. Les labores per a decorar-los es feien a l'escola.</p>
+            <p>S'utilitzava per a guardar les pintes i els respalls i a la piqueta s'hi posava aigua beneïda. Les
+              labores per a decorar-los es feien a l'escola.</p>
             <!--<p class="memory">Afegiu-hi un record d’Antonio, una anècdota o informació sobre la seva història.</p>
             ÀUDIO (fase II): <audio controls preload="none" src="audio/casa-09.mp3"></audio> -->
           </div>
@@ -236,7 +246,7 @@
           <div class="object-info">
             <p class="object-category">A CASA</p>
             <h3>Cocio</h3>
-            <p>Gran recipient de fang o fusta utilitzat antigament per a fer la bugada amb cendra i aigua bullent. 
+            <p>Gran recipient de fang o fusta utilitzat antigament per a fer la bugada amb cendra i aigua bullent.
             </p>
             <!-- <p class="memory">Afegiu-hi un record d’Antonio, una anècdota o informació sobre la seva història.</p>
             ÀUDIO (fase II): <audio controls preload="none" src="audio/casa-11.mp3"></audio> -->
@@ -496,7 +506,8 @@
             <p class="object-category">A CASA</p>
             <h3>Vaixella antiga</h3>
             <p>Gerres i càntirs.</p>
-            <p class="memory">De la besàvia de l'avi. Les més grans eren per guardars els embotits del frito, i les més petites pel vi.</p>
+            <p class="memory">De la besàvia de l'avi. Les més grans eren per guardars els embotits del frito, i les més
+              petites pel vi.</p>
             <!-- ÀUDIO (fase II): <audio controls preload="none" src="audio/casa-27.mp3"></audio> -->
           </div>
         </article>
@@ -572,7 +583,8 @@
           <div class="object-info">
             <p class="object-category">LES FEINES DEL CAMP</p>
             <h3>Arat de ferro</h3>
-            <p>La seva funció principal era llaurar la terra amb dues bèsties, amb molta més profunditat i eficiència que els antics arats
+            <p>La seva funció principal era llaurar la terra amb dues bèsties, amb molta més profunditat i eficiència
+              que els antics arats
               de fusta.</p>
             <!--<p class="memory">Afegiu-hi un record d’Antonio, una anècdota o informació sobre la seva història.</p>
              ÀUDIO (fase II): <audio controls preload="none" src="audio/camp-03.mp3"></audio> -->
@@ -865,7 +877,8 @@
             <p>Es carregava a l'esquena per aplicar tractaments líquids com el sulfat de coure. Funcionava mitjançant
               una bomba de pressió manual accionada amb una palanca, la qual impulsava el líquid a través d'una llança
               per protegir els cultius de plagues i fongs.</p>
-            <p class="memory">Va ser la primera que hi va haver a Sant Vicents de Piedrahita, l'any 1942, portada per Juan Ayala Torres.</p>
+            <p class="memory">Va ser la primera que hi va haver a Sant Vicents de Piedrahita, l'any 1942, portada per
+              Juan Ayala Torres.</p>
             <!-- ÀUDIO (fase II): <audio controls preload="none" src="audio/camp-21.mp3"></audio> -->
           </div>
         </article>
@@ -1364,7 +1377,8 @@
           <div class="object-info">
             <p class="object-category">MÚSICA I FESTES</p>
             <h3>Rondalla de 1960</h3>
-            <p>Cantaven cançons tradicionals de la zona i també la Prosa, dedicada a San Vicent Ferrer, patró del poble.</p>
+            <p>Cantaven cançons tradicionals de la zona i també la Prosa, dedicada a San Vicent Ferrer, patró del poble.
+            </p>
             <!--<p class="memory">Afegiu-hi un record d’Antonio, una anècdota o informació sobre la seva història.</p>
              ÀUDIO (fase II): <audio controls preload="none" src="audio/musica-08.mp3"></audio> -->
           </div>
@@ -1385,39 +1399,121 @@
           </div>
         </article>
       </div>
+
+
+      <div class="load-more-container">
+        <button id="load-more" class="load-more-button" type="button">
+          Carregar més <span aria-hidden="true">↓</span>
+        </button>
+      </div>
+
       <p class="muted" style="margin-top:45px">La col·lecció anirà creixent a poc a poc.</p>
     </section>
     <section class="section village" id="poble">
       <div class="section-label">03 · EL LLOC D’ON VENIM</div>
-      <div class="village-layout">
-        <div>
-          <h2>San Vicente<br><em>de Piedrahita.</em></h2>
-          <p>Per entendre els objectes, també cal conèixer el lloc on van formar part de la vida quotidiana. Aquesta secció és una finestra a la història, el paisatge i les tradicions de Sant Vicents de Piedrahita.
+      
+<div class="village-text">
+  <h2>San Vicente<br><em>de Piedrahita.</em></h2>
 
-Els orígens del poble es remunten a un conjunt de masies disperses pel territori, conegut antigament com les Masies de Piedrahita. Ja al segle XV hi ha constància de terres de conreu i de l'organització del reg de la seva horta. Amb el pas del temps, aquell paisatge de masies i camps va anar configurant el nucli que avui coneixem com a Sant Vicents de Piedrahita.
+  <p class="village-intro">
+    Per entendre els objectes, també cal conèixer el lloc on van formar part de la vida quotidiana. Aquesta secció és una finestra a la història, el paisatge i les tradicions de Sant Vicent de Piedrahita.
+  </p>
 
-La devoció a Sant Vicent Ferrer també forma part de la seva identitat. Al segle XVII s'hi va construir una primera ermita, que més endavant va donar pas a l'església actual, la qual podem veure a la fotografia de l'esquerra.
+  <div class="village-extra" id="village-extra" hidden>
+    <h3>Els orígens del poble</h3>
+    <p>
+      Els orígens del poble es remunten a un conjunt de masies disperses pel territori, conegut antigament com les Masies de Piedrahita, una denominació que apareix en documentació històrica com la recollida per Pascual Madoz a mitjan segle XIX. Ja al segle XV hi ha constància de terres de conreu i de l'organització de l'aigua per regar les masies de l'entorn. Amb el pas del temps, aquell paisatge de cases disseminades, camps i hortes va anar configurant el nucli que avui coneixem com a Sant Vicent de Piedrahita.
+    </p>
 
-L'escut que trobem a la foto de la dreta recull alguns d'aquests símbols: les quatre barres, les antigues masies i la pedra on, segons la tradició, Sant Vicent Ferrer va pujar per predicar. Tres elements que evoquen la història, el territori i la memòria d'aquest indret.</p>
-          
-        </div>
-        <div class="village-photos">
-          <figure>
-            <div class="village-photo">
-              <div class="photo-placeholder">Fotografia del poble<small>imatges/placa.jpg</small></div><img
-                src="imatges/plaça.jpg" alt="Vista de Sant Vicente de Piedrahita" loading="lazy"
-                onerror="this.remove()">
-            </div>
-            <figcaption>L'esglèsia i la plaça porxada</figcaption>
-          </figure>
-          <figure>
-            <div class="village-photo">
-              <div class="photo-placeholder">Escut o imatge històrica<small>imatges/escut.jpeg</small></div><img
-                src="imatges/escut.jpeg" alt="Escut del poble" loading="lazy" onerror="this.remove()">
-            </div>
-            <figcaption>Un símbol de la identitat local</figcaption>
-          </figure>
-        </div>
+    <h3>Una vida lligada a la terra</h3>
+    <p>
+      Durant moltes generacions, la vida al poble va estar estretament lligada a la terra. Les famílies vivien principalment de l'agricultura, tant de secà com de regadiu, i de la ramaderia, especialment de la cria de bestiar boví. Les feines seguien el ritme de les estacions: preparar els camps, sembrar, collir, tenir cura dels animals i aprofitar els recursos que oferia l'entorn.
+    </p>
+    <p>
+      Era una vida de treball i d'esforç, amb pocs recursos i moltes tasques que es feien a mà. Les cases, les eines i els animals formaven part d'un mateix univers quotidià. La vida comunitària tenia un paper fonamental: les celebracions religioses, les festes patronals, les trobades i els costums compartits ajudaven a mantenir els vincles entre veïns i famílies.
+    </p>
+
+    <h3>La fe i les tradicions</h3>
+    <p>
+      La devoció a Sant Vicent Ferrer també forma part de la identitat del poble. Al segle XVII s'hi va construir una primera ermita dedicada al sant, que amb el temps va donar pas a l'església actual, convertida en un dels centres de la vida comunitària. L’escut de la fotografia de la dreta (el qual és una idea original d’Antonio Ayala Peña ja que el poble no disposa d’escut oficial) recull alguns d'aquests símbols: les quatre barres, les antigues masies i la pedra on, segons la tradició, Sant Vicent Ferrer va pujar per predicar.
+    </p>
+
+    <h3>Un poble que canvia</h3>
+    <p>
+      Durant els segles XIX i XX, el poble va viure transformacions importants. La millora de les comunicacions, amb l'obertura de la carretera que el connectava amb Cortes de Arenoso el 1923, va facilitar els desplaçaments i les relacions amb altres poblacions. Però també van canviar les oportunitats de feina i les formes de vida. A partir dels anys seixanta, moltes famílies van marxar cap a ciutats com València i Barcelona a la recerca de noves oportunitats. Aquest moviment migratori va transformar profundament la vida del poble i va deixar enrere moltes de les antigues masies i formes de treball.
+    </p>
+
+    <h3>Una memòria que continua viva</h3>
+    <p>
+      Avui, Sant Vicent conserva bona part del seu paisatge, la seva memòria i el vincle amb les seves tradicions. Les festes, les cases familiars i el retorn de moltes persones durant els períodes de vacances mantenen viu aquest sentiment de pertinença.
+    </p>
+    <p>
+      Aquest paller és també una manera de preservar aquesta història. Cada eina, cada objecte i cada record ens acosten a la vida de les persones que van habitar aquest lloc, van treballar aquestes terres i van construir, generació rere generació, la identitat de Sant Vicent de Piedrahita.
+    </p>
+  </div>
+
+  <button
+    class="village-toggle"
+    id="village-toggle"
+    type="button"
+    aria-expanded="false"
+    aria-controls="village-extra"
+  >
+    Llegir la història completa <span aria-hidden="true">↓</span>
+  </button>
+</div>
+
+        
+<div class="village-photos">
+  <figure class="village-photo-main">
+    <div class="village-photo">
+      <div class="photo-placeholder">
+        Fotografia del poble
+        <small>imatges/plaça.jpg</small>
+      </div>
+      <img
+        src="imatges/plaça.jpg"
+        alt="Vista de la plaça de Sant Vicent de Piedrahita"
+        loading="lazy"
+        onerror="this.remove()"
+      >
+    </div>
+    <figcaption>L'església i la plaça porxada</figcaption>
+  </figure>
+
+  <figure>
+    <div class="village-photo">
+      <div class="photo-placeholder">
+        Escut del poble
+        <small>imatges/escut.jpeg</small>
+      </div>
+      <img
+        src="imatges/escut.jpeg"
+        alt="Escut del poble"
+        loading="lazy"
+        onerror="this.remove()"
+      >
+    </div>
+    <figcaption>Un símbol de la identitat local</figcaption>
+  </figure>
+
+  <figure>
+    <div class="village-photo">
+      <div class="photo-placeholder">
+        Una imatge de la història
+        <small>imatges/poble-historic.jpg</small>
+      </div>
+      <img
+        src="imatges/pilon.jpeg"
+        alt="Imatge històrica de Sant Vicent de Piedrahita"
+        loading="lazy"
+        onerror="this.remove()"
+      >
+    </div>
+    <figcaption>Pilón en honor a Sant Vicent Ferrer situat en el Mirador de San Vicente de Piedrahita.</figcaption>
+  </figure>
+</div>
+
       </div>
     </section>
     <section class="closing">
